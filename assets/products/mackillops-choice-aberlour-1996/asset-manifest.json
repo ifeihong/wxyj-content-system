@@ -301,7 +301,7 @@
       "id": "festive-red-leather-carry-bag",
       "file": "红色皮革手提包多角度展示板.png",
       "category": "节日手提皮革包",
-      "source": "用户于2026-11-24提供的多角度展示板；拍摄或生成方式未核验",
+      "source": "用户于2026-12-02提供的新版多角度展示板，替换2026-11-24版本；拍摄或生成方式未核验",
       "primary_uses": [
         "皮包外观与多角度结构参考",
         "节日礼包视觉一致性"
@@ -313,7 +313,7 @@
       ],
       "dimension_note": "图示长30cm、深17cm、包身高14cm；非实测或内腔尺寸",
       "consumer_evidence": false,
-      "sha256": "8117EBAD075DAAD63FECDEF457FF2F9A9AC7AE9816E103DAE48EC0FFD42890F5"
+      "sha256": "EBFD3EBCF5C082697E65EC82DF9ADD75A0987C1DDB696C93058F3411A3ECFF87"
     }
   ]
 }
